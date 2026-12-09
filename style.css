@@ -1,0 +1,177 @@
+:root{
+  --nuit:#0B1633;
+  --nuit-2:#16264d;
+  --bordeaux:#7B1E3A;
+  --brun:#5C3A21;
+  --emeraude:#0E6B63;
+  --or:#E3B04B;
+  --texte:#F7F0E6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--nuit);color:var(--texte);line-height:1.6}
+h1,h2,h3,.logo{font-family:'Cormorant Garamond',serif}
+a{color:inherit;text-decoration:none}
+
+/* ---------- MENU ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 5%;transition:background .4s}
+.nav.scrolled{background:rgba(11,22,51,.96)}
+.logo{font-size:1.7rem;font-weight:700;color:var(--or)}
+nav a{margin-left:28px;font-size:.95rem}
+nav a:hover{color:var(--or)}
+.burger{display:none;background:none;border:0;color:var(--texte);font-size:1.8rem;cursor:pointer}
+
+/* ---------- ACCUEIL ---------- */
+.hero{position:relative;height:100vh;min-height:520px;overflow:hidden;display:grid;place-items:center;text-align:center}
+.slide{position:absolute;inset:0;background:var(--img) center/cover,linear-gradient(135deg,var(--nuit-2),var(--bordeaux));opacity:0;transition:opacity .35s ease}
+.slide.active{opacity:1}
+/* Couleurs de remplacement tant que les photos ne sont pas ajoutées */
+.slide:nth-child(2){background:var(--img) center/cover,linear-gradient(135deg,var(--brun),var(--nuit))}
+.slide:nth-child(3){background:var(--img) center/cover,linear-gradient(135deg,var(--emeraude),var(--nuit))}
+.slide:nth-child(4){background:var(--img) center/cover,linear-gradient(135deg,var(--bordeaux),var(--brun))}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,22,51,.45),rgba(11,22,51,.8))}
+.hero-text{position:relative;padding:0 6%}
+.hero-text h1{font-size:clamp(3rem,11vw,7rem);font-weight:700;color:var(--or);letter-spacing:.05em}
+.letter{display:inline-block;opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s ease}
+.show .letter{opacity:1;transform:none}
+.sub,.appear{opacity:0;transform:translateY(20px);transition:opacity 1s ease 1.2s,transform 1s ease 1.2s}
+.sub{font-size:1.2rem;margin:8px 0 28px}
+.show .sub,.show .appear{opacity:1;transform:none}
+
+.btn{display:inline-block;background:var(--bordeaux);color:var(--texte);padding:12px 28px;border:1px solid var(--or);border-radius:4px;transition:background .3s,color .3s}
+.btn:hover{background:var(--or);color:var(--nuit)}
+.btn.small{padding:8px 18px;font-size:.9rem}
+
+/* ---------- SECTIONS ---------- */
+.intro{background:linear-gradient(90deg,var(--bordeaux),var(--brun));padding:56px 8%;text-align:center}
+.intro p{max-width:680px;margin:auto;font-size:1.2rem}
+.section{padding:90px 6%}
+.section h2{font-size:2.7rem;text-align:center;margin-bottom:48px;color:var(--or)}
+.s-nuit{background:linear-gradient(180deg,var(--nuit),var(--nuit-2))}
+.s-bordeaux{background:linear-gradient(135deg,var(--bordeaux),#4d1226)}
+.s-emeraude{background:linear-gradient(135deg,var(--emeraude),#0a3f4a)}
+.s-brun{background:linear-gradient(135deg,var(--brun),#3a2314)}
+
+/* ---------- CARTES CHAMBRES ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;max-width:1150px;margin:auto}
+.card{background:var(--nuit);border:1px solid rgba(227,176,75,.4);border-radius:12px;overflow:hidden;transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--or)}
+.card-img{height:200px;background:var(--img) center/cover,linear-gradient(135deg,var(--brun),var(--bordeaux))}
+.card-body{padding:22px}
+.card-body h3{font-size:1.6rem;color:var(--or)}
+.card-body p{margin:8px 0 14px;font-weight:300}
+.meta{list-style:none;margin-bottom:16px;padding:10px 0;border-top:1px solid rgba(227,176,75,.3);border-bottom:1px solid rgba(227,176,75,.3);font-size:.95rem}
+.meta li{display:flex;justify-content:space-between;padding:3px 0}
+.meta strong{color:var(--or);font-weight:500}
+.card-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.price{font-weight:500;font-size:1.05rem}
+
+/* ---------- RESTAURATION ---------- */
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:32px;max-width:1000px;margin:auto}
+.panel-img{height:260px;border-radius:12px;margin-bottom:18px;background:var(--img) center/cover,linear-gradient(135deg,var(--nuit),var(--brun))}
+.panel h3{font-size:1.7rem;color:var(--or)}
+.panel p{margin:6px 0 14px}
+.panel li{list-style:none;padding:8px 0;border-bottom:1px solid rgba(227,176,75,.3)}
+
+/* ---------- SERVICES ---------- */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;max-width:1000px;margin:auto}
+.service{background:var(--nuit);border-radius:12px;overflow:hidden;padding-bottom:22px;text-align:center}
+.service-img{height:180px;margin-bottom:16px;background:var(--img) center/cover,linear-gradient(135deg,var(--nuit-2),var(--emeraude))}
+.service h3{font-size:1.4rem;color:var(--or)}
+.service p{padding:0 18px}
+
+/* ---------- CONTACT ---------- */
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;max-width:800px;margin:auto}
+.contact-box{background:rgba(11,22,51,.55);border:1px solid rgba(227,176,75,.4);border-radius:12px;padding:28px;text-align:center}
+.contact-box h3{font-size:1.6rem;color:var(--or)}
+.contact-box p{margin:8px 0}
+.contact-box .mail{margin-top:16px;word-break:break-all}
+.contact-box a:not(.btn):hover{color:var(--or)}
+.btn.wa{background:#1f7a4d;border-color:#1f7a4d;margin-top:6px}
+.btn.wa:hover{background:#25a566;color:#fff}
+.address{text-align:center;margin-top:36px}
+footer{background:var(--nuit);text-align:center;padding:22px;font-size:.9rem}
+
+/* ---------- ADAPTATION AUX ÉCRANS ---------- */
+@media(max-width:760px){
+  .burger{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;background:var(--nuit);display:none;flex-direction:column;padding:10px 5% 20px}
+  nav.open{display:flex}
+  nav a{margin:10px 0}
+  .section{padding:70px 5%}
+}
+@media(prefers-reduced-motion:reduce){
+  .slide{transition:none}
+  .letter,.sub,.appear{transition:none;opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
