@@ -20,7 +20,7 @@ title.innerHTML = '';
   title.appendChild(s);
 });
 
-// Accueil : les photos défilent vite, puis "Marwa Palace" apparaît et reste
+// Accueil : les photos défilent vite, puis "Maroua Palace" apparaît et reste
 const slides = document.querySelectorAll('.slide');
 const PAUSE_PHOTO = 900;   // temps par photo en millisecondes (plus petit = plus rapide)
 let n = 0;
