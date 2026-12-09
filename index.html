@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marwa Palace – Hôtel à Maroua</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#accueil" class="logo">Maroua Palace</a>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu">☰</button>
+  <nav id="menu">
+    <a href="#accueil">Accueil</a>
+    <a href="#chambres">Chambres</a>
+    <a href="#restauration">Restauration</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ===== ACCUEIL : les photos défilent vite, puis le titre apparaît ===== -->
+<!-- La dernière photo (accueil4.jpg) reste derrière le titre -->
+<section class="hero" id="accueil">
+  <div class="slide" style="--img:url('images/entree.jpeg')"></div>
+  <div class="slide" style="--img:url('images/aceuil.jpeg')"></div>
+  <div class="slide" style="--img:url('images/acceuil3.jpeg')"></div>
+  <div class="slide" style="--img:url('images/acceuil4.jpeg')"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-text" id="heroText">
+    <h1 id="title">Maroua Palace</h1>
+    <p class="sub">Votre hôtel au cœur de Maroua</p>
+    <a href="#chambres" class="btn appear">Découvrir les chambres</a>
+  </div>
+</section>
+
+<section class="intro">
+  <p>Bienvenue au Maroua Palace. Chambres confortables, cuisine soignée et accueil chaleureux, pour vos séjours d’affaires comme pour vos vacances.</p>
+</section>
+
+<!-- ===== CHAMBRES ===== -->
+<!-- Pour changer un prix ou une heure : modifie le texte dans <span class="price"> et <strong> -->
+<section class="section s-nuit" id="chambres">
+  <h2>Nos chambres</h2>
+  <div class="cards">
+
+    <article class="card">
+      <div class="card-img" style="--img:url('images/chambre standard.jpeg')"></div>
+      <div class="card-body">
+        <h3>Chambre Standard</h3>
+        <p>Lit double, climatisation, télévision et salle de bain privée.</p>
+        <ul class="meta">
+          <li>Arrivée dès <strong></strong></li>
+          <li>Départ avant <strong>12h00</strong></li>
+        </ul>
+        <div class="card-foot">
+          <span class="price">25 000 FCFA / nuit</span>
+          <a href="#contact" class="btn small">Réserver</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-img" style="--img:url('images/chambre vip.jpeg')"></div>
+      <div class="card-body">
+        <h3>Chambre VIP</h3>
+        <p>Grand lit, coin salon, Wi-Fi rapide.</p>
+        <ul class="meta">
+          <li>Arrivée dès <strong></strong></li>
+          <li>Départ avant <strong>12h00</strong></li>
+        </ul>
+        <div class="card-foot">
+          <span class="price">40 000 FCFA / nuit</span>
+          <a href="#contact" class="btn small">Réserver</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-img" style="--img:url('images/appartement.jpeg')"></div>
+      <div class="card-body">
+        <h3>Appartement</h3>
+        <p>Salon séparé, chambre, cuisine équipée et balcon, pour les longs séjours.</p>
+        <ul class="meta">
+          <li>Arrivée dès <strong></strong></li>
+          <li>Départ avant <strong>12h00</strong></li>
+        </ul>
+        <div class="card-foot">
+          <span class="price">50 000 FCFA / nuit</span>
+          <a href="#contact" class="btn small">Réserver</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-img" style="--img:url('conference/conf.jpeg')"></div>
+      <div class="card-body">
+        <h3>Salle de conférence</h3>
+        <p>Pour réunions, séminaires et formations. Vidéoprojecteur et sonorisation.</p>
+        <ul class="meta">
+          <li>Début dès <strong>08h00</strong></li>
+          <li>Fin avant <strong>18h00</strong></li>
+        </ul>
+        <div class="card-foot">
+          <span class="price">/ jour</span>
+          <a href="#contact" class="btn small">Demander un devis</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== RESTAURATION ===== -->
+<section class="section s-bordeaux" id="restauration">
+  <h2>Restauration et détente</h2>
+  <div class="duo">
+    <article class="panel">
+      <div class="panel-img" style="--img:url('images/restaurant.jpeg')"></div>
+      <h3>Le restaurant</h3>
+      <p>Cuisine camerounaise et internationale, préparée chaque jour avec des produits frais.</p>
+      <ul>
+        <li>Petit-déjeuner : 6h30 – 10h</li>
+        <li>Déjeuner : 12h – 15h</li>
+        <li>Dîner : 19h – 22h30</li>
+      </ul>
+    </article>
+    <article class="panel">
+      <div class="panel-img" style="--img:url('images/piscine.jpeg')"></div>
+      <h3>La piscine</h3>
+      <p>Détendez-vous au bord de l’eau après une journée de travail ou de visite.</p>
+      <ul>
+        <li>Ouverte tous les jours : 8h – 20h</li>
+        <li>1500 FRANCFA</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section s-emeraude" id="services">
+  <h2>Services</h2>
+  <div class="services">
+    <article class="service">
+      <div class="service-img" style="--img:url('vehi/VOITURE.jpeg')"></div>
+      <h3>Parking</h3>
+      <p>Des voitures de transport à votreSS dispositions en cas de demande.</p>
+    </article>
+    <article class="service">
+      <div class="service-img" style="--img:url('images/WhatsApp Image 2026-11-12 at 20.08.27.jpeg')"></div>
+      <h3>Wi-Fi</h3>
+      <p>Une connexion rapide et gratuite dans tout l’hôtel.</p>
+    </article>
+    <article class="service">
+      <div class="service-img" style="--img:url('images/entretien.jpeg')"></div>
+      <h3>Entretien des chambres</h3>
+      <p>Chambres nettoyées et préparées chaque jour.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<!-- WhatsApp : écris le numéro sans "+" ni espaces dans wa.me/ (ex : 237691234567) -->
+<section class="section s-brun" id="contact">
+  <h2>Nous contacter</h2>
+  <div class="contact">
+    <div class="contact-box">
+      <h3>Réceptionniste</h3>
+      <p><a href="tel:+237693576114">+237 693 57 61 14</a></p>
+      <a class="btn wa" href="https://wa.me/237600000001?text=Bonjour%20Marwa%20Palace" target="_blank" rel="noopener">WhatsApp</a>
+      <p class="mail"><a href="mailto:marouapalacehotel@gmail.com">marouapalacehotel@gmail.com</a></p>
+    </div>
+    <div class="contact-box">
+      <h3>Assistant</h3>
+      <p><a href="tel:+237">+237 699 99 85 39</a></p>
+      <a class="btn wa" href="https://wa.me/237699998539?text=Bonjour%20Marwa%20Palace" target="_blank" rel="noopener">WhatsApp</a>
+      <p class="mail"><a href="mailto:direction@marwapalace.cm">direction@marwapalace.cm</a></p>
+    </div>
+  </div>
+  <p class="address">Maroua Palace, Maroua, Extrême-Nord, Cameroun</p>
+</section>
+
+<footer>© 2026 Marwa Palace – Maroua</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
